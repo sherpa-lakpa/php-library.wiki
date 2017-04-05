@@ -1,4 +1,4 @@
-This is simple library management system which still under development. It has profile for student and Admin is directly chosen. There is admin panel with CRUD by AJAX.
+This is simple library management system which is still under development. It has profile page for student who are able to bookmark or issue books after login. There is admin panel with CRUD by AJAX.
 
 Platform used are:
  * HTML
